@@ -1,4 +1,5 @@
 // @ts-check
+import { openAsBlob } from 'node:fs';
 import { startMock } from '../server.mjs';
 
 export const TEST_TOKEN = `hsr1:eu:pat.${'0123456789abcdef'.repeat(2)}.${'fedcba9876543210'.repeat(4)}`;
@@ -56,6 +57,14 @@ export async function withMock(fn, options = {}) {
   } finally {
     await running.close();
   }
+}
+
+/**
+ * The bytes of a file under `fixtures/`, read through a file-backed Blob.
+ * @param {string} relative
+ */
+export async function fixtureBytes(relative) {
+  return Buffer.from(await (await openAsBlob(new URL(`../../fixtures/${relative}`, import.meta.url))).arrayBuffer());
 }
 
 export const FILE_SIZE = 161037;
