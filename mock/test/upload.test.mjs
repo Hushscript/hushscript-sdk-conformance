@@ -1,10 +1,9 @@
 // @ts-check
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { request } from 'node:http';
 import { test } from 'node:test';
 import { exceedsKeytermWords, STT37_LANGUAGES, UNIVERSAL_2_LANGUAGES } from '../languages.mjs';
-import { FILE_SIZE, createJob, partBytes, select, withMock } from './helpers.mjs';
+import { FILE_SIZE, createJob, fixtureBytes, partBytes, select, withMock } from './helpers.mjs';
 
 const OPEN = { account: { balance_seconds: 36000 } };
 
@@ -438,7 +437,7 @@ test('create: idempotency keys accept only 16–128 ASCII bytes without spaces',
   });
 });
 
-const FIXTURE = readFileSync(new URL('../../fixtures/media/cbr-20s.mp3', import.meta.url));
+const FIXTURE = await fixtureBytes('media/cbr-20s.mp3');
 
 for (const name of [
   'happy-direct',

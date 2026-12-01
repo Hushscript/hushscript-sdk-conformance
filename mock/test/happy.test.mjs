@@ -1,11 +1,10 @@
 // @ts-check
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { withMock } from './helpers.mjs';
+import { fixtureBytes, withMock } from './helpers.mjs';
 
-const FILE = readFileSync(new URL('../../fixtures/media/cbr-20s.mp3', import.meta.url));
+const FILE = await fixtureBytes('media/cbr-20s.mp3');
 const SIZE = FILE.length;
 
 test('happy-direct: create, PUT parts to /__r2, complete, job, transcript', async () => {

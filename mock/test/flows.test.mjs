@@ -1,10 +1,9 @@
 // @ts-check
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
 import { test } from 'node:test';
-import { createJob, withMock } from './helpers.mjs';
+import { createJob, fixtureBytes, withMock } from './helpers.mjs';
 
-const FILE = readFileSync(new URL('../../fixtures/media/cbr-20s.mp3', import.meta.url));
+const FILE = await fixtureBytes('media/cbr-20s.mp3');
 
 /** @param {{ part_size_bytes: number }} upload @param {number} n */
 function partBytes(upload, n) {

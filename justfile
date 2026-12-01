@@ -45,14 +45,14 @@ goldens:
     rm -rf fixtures/exports.old
     trap - EXIT
 
-# mock self-tests on Node 24 (default) or 26; no network, repo mounted read-only
+# mock self-tests on Node 24 (default) or 26; no network, the dev image's copy of the repo
 test node="24":
     #!/usr/bin/env bash
     set -euo pipefail
     case "{{node}}" in 24) image="{{node24_image}}" ;; 26) image="{{node26_image}}" ;; *) echo "node must be 24 or 26" >&2; exit 2 ;; esac
-    docker run {{sandbox}} --network none --user "$(id -u):$(id -g)" \
-      -v "$(pwd)":/work:ro -w /work -e HOME=/tmp \
-      "$image" timeout 300 node --test "mock/test/*.test.mjs"
+    docker build --quiet --target dev --build-arg NODE_IMAGE="$image" -f docker/dev.Dockerfile -t hushscript-sdk-conformance-dev:local .
+    docker run {{sandbox}} --network none -e HOME=/tmp \
+      hushscript-sdk-conformance-dev:local timeout 300 node --test "mock/test/*.test.mjs"
 
 # every static check: types, eslint, prettier, hadolint, actionlint, zizmor, shellcheck, gitleaks, typos
 lint node="24":
