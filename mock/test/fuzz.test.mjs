@@ -1,7 +1,7 @@
 // @ts-check
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import fc from 'fast-check';
+import * as fc from 'fast-check';
 import { exceedsKeytermWords, refusesTypedContext } from '../languages.mjs';
 import { subsetMatch } from '../verify.mjs';
 import { withMock } from './helpers.mjs';
@@ -14,7 +14,7 @@ test('property: arbitrary JSON bodies on any route are answered, never a 5xx', a
   await withMock(async (m) => {
     await m.scenario('happy-direct');
     await fc.assert(
-      fc.asyncProperty(
+      fc.property(
         fc.constantFrom(...METHODS),
         fc.constantFrom(...ROUTE_PREFIXES),
         fc.array(fc.string({ maxLength: 12 }), { maxLength: 3 }),
@@ -42,7 +42,7 @@ test('property: arbitrary bytes for an upload part are rejected cleanly or accep
       })
     ).json;
     await fc.assert(
-      fc.asyncProperty(fc.uint8Array({ maxLength: 2048 }), fc.integer({ min: -2, max: 12 }), async (bytes, n) => {
+      fc.property(fc.uint8Array({ maxLength: 2048 }), fc.integer({ min: -2, max: 12 }), async (bytes, n) => {
         const res = await m.api('PUT', `/v1/uploads/${id}/parts/${n}`, {
           body: bytes,
           headers: { 'content-type': 'application/octet-stream' },
