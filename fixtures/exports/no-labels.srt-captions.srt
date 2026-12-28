@@ -1,9 +1,15 @@
 1
-00:00:00,000 --> 00:00:07,000
+00:00:00,000 --> 00:00:05,238
 This recording has no speaker labels at
-all, so the transcript is a single block
 
 2
-00:00:10,590 --> 00:00:17,590
+00:00:05,238 --> 00:00:10,610
+all, so the transcript is a single block
+
+3
+00:00:10,610 --> 00:00:15,311
 of text that still has to wrap into
+
+4
+00:00:15,311 --> 00:00:18,400
 readable subtitle cues.

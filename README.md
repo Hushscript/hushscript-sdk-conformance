@@ -36,7 +36,7 @@ also has `<transcript>.<variant>.es.<ext>` for its Spanish body and `<transcript
 
 | Variant | Options |
 |---|---|
-| `srt-captions`, `vtt-captions` | caption splitting (42 chars, 2 lines, 7000 ms) |
+| `srt-captions`, `vtt-captions` | caption splitting (line length by script, 2 lines, 7000 ms) |
 | `srt-plain`, `vtt-plain` | one cue per utterance |
 | `txt-default` | speakers on, merge on, no timestamps |
 | `txt-nospeakers` | speakers off |

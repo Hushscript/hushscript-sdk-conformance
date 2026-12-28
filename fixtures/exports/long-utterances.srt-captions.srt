@@ -88,50 +88,55 @@ delta echo foxtrot golf hotel india juliet
 Speaker B: kilo lima mike november, oscar.
 
 19
-00:00:41,500 --> 00:00:48,500
+00:00:41,500 --> 00:00:48,492
 Speaker A: november oscar papa quebec romeo sierra
-tango uniform victor whiskey xray, yankee
+tango uniform victor whiskey xray,
 
 20
-00:00:49,144 --> 00:00:56,144
-Speaker A: zulu alpha bravo charlie delta echo
-foxtrot golf hotel india, juliet kilo lima
+00:00:48,492 --> 00:00:55,492
+Speaker A: yankee zulu alpha bravo charlie delta echo
+foxtrot golf hotel india, juliet
 
 21
-00:00:56,504 --> 00:01:03,504
-Speaker A: mike november oscar papa quebec romeo
-sierra tango, uniform victor whiskey xray
+00:00:55,579 --> 00:01:02,098
+Speaker A: kilo lima mike november oscar papa quebec
+romeo sierra tango, uniform
 
 22
-00:01:03,959 --> 00:01:10,959
-Speaker A: yankee zulu alpha bravo charlie delta
-echo, foxtrot golf hotel india juliet kilo
+00:01:02,098 --> 00:01:08,807
+Speaker A: victor whiskey xray yankee zulu alpha
+bravo charlie delta echo, foxtrot
 
 23
-00:01:11,508 --> 00:01:18,508
-Speaker A: lima mike november oscar papa, quebec
-romeo sierra tango uniform victor whiskey
+00:01:08,807 --> 00:01:15,610
+Speaker A: golf hotel india juliet kilo lima mike
+november oscar papa, quebec romeo
 
 24
-00:01:18,963 --> 00:01:25,963
-Speaker A: xray yankee zulu alpha, bravo charlie
-delta echo foxtrot golf hotel india juliet
+00:01:15,610 --> 00:01:22,508
+Speaker A: sierra tango uniform victor whiskey xray
+yankee zulu alpha, bravo charlie
 
 25
-00:01:26,512 --> 00:01:33,512
-Speaker A: kilo lima, mike november oscar papa quebec
-romeo sierra tango uniform victor whiskey,
+00:01:22,508 --> 00:01:29,406
+Speaker A: delta echo foxtrot golf hotel india juliet
+kilo lima, mike november oscar
 
 26
-00:01:34,533 --> 00:01:41,533
-Speaker A: xray yankee zulu alpha bravo charlie delta
-echo foxtrot golf hotel, india juliet kilo
+00:01:29,406 --> 00:01:36,114
+Speaker A: papa quebec romeo sierra tango uniform
+victor whiskey, xray yankee zulu
 
 27
-00:01:42,554 --> 00:01:49,554
-Speaker A: lima mike november oscar papa quebec romeo
-sierra, tango uniform victor whiskey xray
+00:01:36,114 --> 00:01:43,012
+Speaker A: alpha bravo charlie delta echo foxtrot
+golf hotel, india juliet kilo lima
 
 28
-00:01:50,480 --> 00:01:53,500
-Speaker A: yankee zulu alpha bravo charlie.
+00:01:43,012 --> 00:01:50,004
+Speaker A: mike november oscar papa quebec romeo
+sierra, tango uniform victor whiskey
+
+29
+00:01:50,004 --> 00:01:53,500
+Speaker A: xray yankee zulu alpha bravo charlie.
