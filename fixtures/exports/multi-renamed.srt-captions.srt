@@ -37,11 +37,11 @@ tickets about the first upload.
 Dana: Good to hear.
 
 10
-00:00:26,000 --> 00:00:33,000
+00:00:26,000 --> 00:00:32,448
 Dana: Next topic: the release schedule, which
-depends on the review of the new billing
+depends on the review of the new
 
 11
-00:00:33,164 --> 00:00:38,000
-Dana: screens and on how quickly the
+00:00:32,448 --> 00:00:38,000
+Dana: billing screens and on how quickly the
 translations come back.
